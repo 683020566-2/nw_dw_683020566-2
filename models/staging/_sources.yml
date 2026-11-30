@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Raw Northwind tables loaded from CSV files.
+    database: northwind_raw
+    schema: raw
+    tables:
+      - name: customer
+      - name: employees
+      - name: orders
+      - name: order_details
+      - name: products
+      - name: suppliers
+      - name: shippers
+      - name: legacy_orders
+      - name: legacy_order_details

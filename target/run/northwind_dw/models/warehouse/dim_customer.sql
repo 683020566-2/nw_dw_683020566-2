@@ -1,0 +1,33 @@
+
+    
+
+    create  table
+      "northwind_dw"."warehouse"."dim_customer__dbt_tmp"
+  
+    
+    as (
+      select
+    row_number() over (order by customer_id) as customer_key,
+    customer_id,
+    company,
+    last_name,
+    first_name,
+    concat_ws(' ', first_name, last_name) as customer_name,
+    email_address,
+    job_title,
+    business_phone,
+    home_phone,
+    mobile_phone,
+    fax_number,
+    address,
+    city,
+    state_province,
+    zip_postal_code,
+    country_region,
+    web_page,
+    notes,
+    current_timestamp as insertion_timestamp
+from "northwind_dw"."staging"."stg_customers"
+    );
+    
+  

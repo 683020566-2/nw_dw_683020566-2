@@ -44,3 +44,9 @@ def main() -> None:
 
 if __name__ == "__main__":
    main()
+
+``` python
+   python -m venv .venv # create python env
+   source .venv/bin/activate 
+   pip install -r requirements.txt
+   python scripts/data_extract.py

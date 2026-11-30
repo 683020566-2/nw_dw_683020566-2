@@ -1,5 +1,5 @@
 select
-    id           as product_id,
+    try_cast(id as integer) as product_id,
     product_code,
     product_name,
     description,

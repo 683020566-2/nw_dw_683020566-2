@@ -1,8 +1,8 @@
 
   
-  create view "northwind_dw"."staging"."stg_employees__dbt_tmp" as (
+  create view "northwind_dw"."main_staging"."stg_employees__dbt_tmp" as (
     select
-    try_cast(id as integer) as employee_id,
+    id          as employee_id,
     company,
     last_name,
     first_name,

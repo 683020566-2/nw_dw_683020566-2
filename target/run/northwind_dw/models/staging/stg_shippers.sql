@@ -1,9 +1,9 @@
 
   
-  create view "northwind_dw"."staging"."stg_shippers__dbt_tmp" as (
+  create view "northwind_dw"."main_staging"."stg_shippers__dbt_tmp" as (
     select
-    try_cast(id as integer) as shipper_id,
-    company as shipper_company,
+    id          as shipper_id,
+    company     as shipper_company,
     last_name,
     first_name,
     email_address,

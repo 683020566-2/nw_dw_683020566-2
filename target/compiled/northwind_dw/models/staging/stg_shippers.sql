@@ -1,6 +1,6 @@
 select
-    try_cast(id as integer) as shipper_id,
-    company as shipper_company,
+    id          as shipper_id,
+    company     as shipper_company,
     last_name,
     first_name,
     email_address,

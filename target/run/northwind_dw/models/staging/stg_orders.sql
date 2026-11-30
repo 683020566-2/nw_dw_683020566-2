@@ -1,6 +1,6 @@
 
   
-  create view "northwind_dw"."staging"."stg_orders__dbt_tmp" as (
+  create view "northwind_dw"."main_staging"."stg_orders__dbt_tmp" as (
     select
     'current' as source_system,
     try_cast(id as integer) as order_id,

@@ -1,6 +1,6 @@
 
   
-  create view "northwind_dw"."staging"."stg_customers__dbt_tmp" as (
+  create view "northwind_dw"."main_staging"."stg_customers__dbt_tmp" as (
     select distinct
     id              as customer_id,
     company,

@@ -1,5 +1,5 @@
 select
-    try_cast(id as integer) as employee_id,
+    id          as employee_id,
     company,
     last_name,
     first_name,

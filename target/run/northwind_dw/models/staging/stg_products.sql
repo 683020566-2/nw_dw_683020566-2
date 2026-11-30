@@ -1,6 +1,6 @@
 
   
-  create view "northwind_dw"."staging"."stg_products__dbt_tmp" as (
+  create view "northwind_dw"."main_staging"."stg_products__dbt_tmp" as (
     select
     try_cast(id as integer) as product_id,
     product_code,

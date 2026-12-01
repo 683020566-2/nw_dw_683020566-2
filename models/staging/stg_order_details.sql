@@ -1,13 +1,25 @@
 select
     'current' as source_system,
-    try_cast(id as integer) as order_detail_id,
-    try_cast(order_id as integer) as order_id,
-    try_cast(product_id as integer) as product_id,
-    try_cast(quantity as integer) as quantity,
-    try_cast(unit_price as decimal(18, 4)) as unit_price,
-    try_cast(discount as decimal(9, 4)) as discount,
-    try_cast(status_id as integer) as status_id,
-    try_cast(date_allocated as date) as date_allocated,
-    try_cast(purchase_order_id as integer) as purchase_order_id,
-    try_cast(inventory_id as integer) as inventory_id
+    id as order_id,
+    employee_id,
+    customer_id,
+    parse_date('%m/%d/%Y', order_date) as order_date,
+    parse_date('%m/%d/%Y', shipped_date) as shipped_date,
+    parse_date('%m/%d/%Y', paid_date) as paid_date,
+        
+    shipper_id,
+    ship_name,
+    ship_address,
+    ship_city,
+    ship_state_province,
+    ship_zip_postal_code,
+    ship_country_region,
+    shipping_fee,
+    taxes,
+    payment_type,
+    notes,
+    tax_rate,
+    tax_status_id,
+    status_id as order_status_id
+
 from {{ source('raw', 'order_details') }}

@@ -3565,3 +3565,90 @@ alter view "northwind_dw"."main_staging"."stg_suppliers__dbt_tmp" rename to "stg
 [0m09:15:28.707877 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa2a80d3230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa2a16d56d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fa2a0196e70>]}
 [0m09:15:28.708923 [debug] [MainThread]: Flushing usage events
 [0m09:15:30.832346 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m04:01:09.670200 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7060487b9a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70604a68cb90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x706046f87890>]}
+
+
+============================== 04:01:09.727784 | 46a86844-20d4-45b2-ab50-5b066253be8d ==============================
+[0m04:01:09.727784 [info ] [MainThread]: Running with dbt=1.12.7
+[0m04:01:09.728777 [debug] [MainThread]: running dbt with arguments {'hints_enabled': 'True', 'no_print': 'None', 'fail_fast': 'False', 'debug': 'False', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'static_parser': 'True', 'use_colors': 'True', 'empty': 'None', 'log_path': '/workspaces/nw_dw_683020566-2/logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'use_experimental_parser': 'False', 'maximum_seed_size_mib': '1', 'invocation_command': 'dbt debug', 'warn_error': 'None', 'introspect': 'True', 'log_format': 'default', 'target_path': 'None', 'printer_width': '80', 'profiles_dir': '/workspaces/nw_dw_683020566-2', 'version_check': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False'}
+[0m04:01:09.745219 [info ] [MainThread]: dbt version: 1.12.7
+[0m04:01:09.745768 [info ] [MainThread]: python version: 3.14.2
+[0m04:01:09.746387 [info ] [MainThread]: python path: /workspaces/nw_dw_683020566-2/.venv/bin/python
+[0m04:01:09.746886 [info ] [MainThread]: os info: Linux-6.8.0-1070-azure-x86_64-with-glibc2.39
+[0m04:01:09.910141 [info ] [MainThread]: Using profiles dir at /workspaces/nw_dw_683020566-2
+[0m04:01:09.910848 [info ] [MainThread]: Using profiles.yml file at /workspaces/nw_dw_683020566-2/profiles.yml
+[0m04:01:09.911346 [info ] [MainThread]: Using dbt_project.yml file at /workspaces/nw_dw_683020566-2/dbt_project.yml
+[0m04:01:09.913117 [info ] [MainThread]: adapter type: duckdb
+[0m04:01:09.913614 [info ] [MainThread]: adapter version: 1.11.1
+[0m04:01:10.056706 [info ] [MainThread]: Configuration:
+[0m04:01:10.057387 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m04:01:10.057990 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m04:01:10.058501 [info ] [MainThread]: Required dependencies:
+[0m04:01:10.059061 [debug] [MainThread]: Executing "git --help"
+[0m04:01:10.064386 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m04:01:10.065111 [debug] [MainThread]: STDERR: "b''"
+[0m04:01:10.065735 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m04:01:10.066446 [info ] [MainThread]: Connection:
+[0m04:01:10.067123 [info ] [MainThread]:   database: northwind_dw
+[0m04:01:10.067816 [info ] [MainThread]:   schema: main
+[0m04:01:10.069025 [info ] [MainThread]:   path: northwind_dw.duckdb
+[0m04:01:10.069754 [info ] [MainThread]:   config_options: None
+[0m04:01:10.070370 [info ] [MainThread]:   extensions: None
+[0m04:01:10.070999 [info ] [MainThread]:   settings: {}
+[0m04:01:10.071632 [info ] [MainThread]:   external_root: .
+[0m04:01:10.072256 [info ] [MainThread]:   use_credential_provider: None
+[0m04:01:10.072759 [info ] [MainThread]:   attach: [{'path': 'northwind.duckdb', 'type': None, 'alias': 'northwind_raw', 'secret': None, 'read_only': False, 'options': None, 'is_ducklake': None}]
+[0m04:01:10.073407 [info ] [MainThread]:   filesystems: None
+[0m04:01:10.074102 [info ] [MainThread]:   remote: None
+[0m04:01:10.074773 [info ] [MainThread]:   plugins: None
+[0m04:01:10.075500 [info ] [MainThread]:   disable_transactions: False
+[0m04:01:10.076334 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m04:01:10.291691 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m04:01:10.544652 [debug] [MainThread]: Using duckdb connection "debug"
+[0m04:01:10.545169 [debug] [MainThread]: On debug: select 1 as id
+[0m04:01:10.545630 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m04:01:10.572234 [debug] [MainThread]: SQL status: OK in 0.027 seconds
+[0m04:01:10.573365 [debug] [MainThread]: On debug: Close
+[0m04:01:10.573837 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m04:01:10.574371 [info ] [MainThread]: [32mAll checks passed![0m
+[0m04:01:10.577040 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 1.0636544, "process_in_blocks": "4768", "process_kernel_time": 0.367512, "process_mem_max_rss": "170488", "process_out_blocks": "24", "process_user_time": 2.219936}
+[0m04:01:10.577676 [debug] [MainThread]: Command `dbt debug` succeeded at 04:01:10.577563 after 1.06 seconds
+[0m04:01:10.578123 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m04:01:10.578613 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70604adabe10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x706041f627b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x706041bb4160>]}
+[0m04:01:10.579179 [debug] [MainThread]: Flushing usage events
+[0m04:01:11.582458 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m04:02:14.189924 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7685488cda90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76854a814b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7685470b3890>]}
+
+
+============================== 04:02:14.193453 | 7a9577ea-2055-45dc-b2e9-659b694b94cc ==============================
+[0m04:02:14.193453 [info ] [MainThread]: Running with dbt=1.12.7
+[0m04:02:14.194200 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'invocation_command': 'dbt run --select stg_order', 'target_path': 'None', 'log_path': '/workspaces/nw_dw_683020566-2/logs', 'partial_parse': 'True', 'debug': 'False', 'empty': 'False', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'hints_enabled': 'True', 'use_colors': 'True', 'profiles_dir': '/workspaces/nw_dw_683020566-2', 'log_cache_events': 'False', 'version_check': 'True', 'static_parser': 'True', 'log_format': 'default', 'quiet': 'False', 'warn_error': 'None', 'no_print': 'None', 'use_experimental_parser': 'False', 'printer_width': '80', 'cache_selected_only': 'False', 'maximum_seed_size_mib': '1', 'introspect': 'True'}
+[0m04:02:14.503846 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7a9577ea-2055-45dc-b2e9-659b694b94cc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76854af37e10>]}
+[0m04:02:14.610703 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7a9577ea-2055-45dc-b2e9-659b694b94cc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76854aa979b0>]}
+[0m04:02:14.612927 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m04:02:14.749807 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m04:02:14.989903 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 3 files changed.
+[0m04:02:14.991464 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/staging/stg_products.sql
+[0m04:02:14.992357 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/staging/stg_orders.sql
+[0m04:02:14.993364 [debug] [MainThread]: Partial parsing: updated file: northwind_dw://models/staging/stg_order_details.sql
+[0m04:02:15.748732 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '7a9577ea-2055-45dc-b2e9-659b694b94cc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x768541eb9450>]}
+[0m04:02:15.894716 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/nw_dw_683020566-2/target/manifest.json
+[0m04:02:15.897079 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/nw_dw_683020566-2/target/semantic_manifest.json
+[0m04:02:15.916579 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/nw_dw_683020566-2/target/osi_document.json
+[0m04:02:15.933877 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '7a9577ea-2055-45dc-b2e9-659b694b94cc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76854137d5e0>]}
+[0m04:02:15.934824 [info ] [MainThread]: Found 15 models, 51 data tests, 9 sources, 513 macros
+[0m04:02:15.935395 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7a9577ea-2055-45dc-b2e9-659b694b94cc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7685413967b0>]}
+[0m04:02:15.936469 [warn ] [MainThread]: [[33mWARNING[0m]: The selection criterion 'stg_order' does not match any enabled nodes
+[0m04:02:15.939462 [warn ] [MainThread]: [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m04:02:15.940317 [debug] [MainThread]: Command end result
+[0m04:02:15.987052 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/nw_dw_683020566-2/target/manifest.json
+[0m04:02:15.989423 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/nw_dw_683020566-2/target/semantic_manifest.json
+[0m04:02:15.991460 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/nw_dw_683020566-2/target/osi_document.json
+[0m04:02:15.995068 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/nw_dw_683020566-2/target/run_results.json
+[0m04:02:15.996208 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.9023685, "process_in_blocks": "4656", "process_kernel_time": 0.358431, "process_mem_max_rss": "153968", "process_out_blocks": "4792", "process_user_time": 3.474104}
+[0m04:02:15.996830 [debug] [MainThread]: Command `dbt run` succeeded at 04:02:15.996720 after 1.90 seconds
+[0m04:02:15.997332 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76854729d300>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7685413d3d10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7685413d3ad0>]}
+[0m04:02:15.997803 [debug] [MainThread]: Flushing usage events
+[0m04:02:16.982840 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,12 +1,12 @@
 with all_orders as (
-    select * from "northwind_dw"."staging"."stg_orders"
+    select * from "northwind_dw"."main_staging"."stg_orders"
     union all
-    select * from "northwind_dw"."staging"."stg_legacy_orders"
+    select * from "northwind_dw"."main_staging"."stg_legacy_orders"
 ),
 all_order_details as (
-    select * from "northwind_dw"."staging"."stg_order_details"
+    select * from "northwind_dw"."main_staging"."stg_order_details"
     union all
-    select * from "northwind_dw"."staging"."stg_legacy_order_details"
+    select * from "northwind_dw"."main_staging"."stg_legacy_order_details"
 )
 
 select
@@ -37,13 +37,13 @@ from all_order_details as od
 inner join all_orders as o
     on od.source_system = o.source_system
     and od.order_id = o.order_id
-inner join "northwind_dw"."warehouse"."dim_date" as d
+inner join "northwind_dw"."main_warehouse"."dim_date" as d
     on o.order_date = d.date_day
-inner join "northwind_dw"."warehouse"."dim_customer" as c
+inner join "northwind_dw"."main_warehouse"."dim_customer" as c
     on o.customer_id = c.customer_id
-inner join "northwind_dw"."warehouse"."dim_employee" as e
+inner join "northwind_dw"."main_warehouse"."dim_employee" as e
     on o.employee_id = e.employee_id
-inner join "northwind_dw"."warehouse"."dim_product" as p
+inner join "northwind_dw"."main_warehouse"."dim_product" as p
     on od.product_id = p.product_id
-left join "northwind_dw"."warehouse"."dim_shipper" as s
+left join "northwind_dw"."main_warehouse"."dim_shipper" as s
     on coalesce(o.shipper_id, 0) = s.shipper_id

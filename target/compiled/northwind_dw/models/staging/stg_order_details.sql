@@ -1,13 +1,11 @@
 select
-    'current' as source_system,
-    try_cast(id as integer) as order_detail_id,
-    try_cast(order_id as integer) as order_id,
-    try_cast(product_id as integer) as product_id,
-    try_cast(quantity as integer) as quantity,
-    try_cast(unit_price as decimal(18, 4)) as unit_price,
-    try_cast(discount as decimal(9, 4)) as discount,
-    try_cast(status_id as integer) as status_id,
-    try_cast(date_allocated as date) as date_allocated,
-    try_cast(purchase_order_id as integer) as purchase_order_id,
-    try_cast(inventory_id as integer) as inventory_id
-from "northwind_raw"."raw"."order_details"
+    'legacy'                                                    as source_system,
+    id                                                          as order_detail_id,
+    order_id,
+    product_id,
+    quantity,
+    unit_price,
+    cast(discount as double)                                    as discount,
+    status_id                                                   as order_detail_status_id,
+    cast(strptime(date_allocated, '%m/%d/%Y %H:%M:%S') as date) as date_allocated
+from "northwind_raw"."raw"."legacy_order_details"

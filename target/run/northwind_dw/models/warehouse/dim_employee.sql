@@ -2,7 +2,7 @@
     
 
     create  table
-      "northwind_dw"."warehouse"."dim_employee__dbt_tmp"
+      "northwind_dw"."main_warehouse"."dim_employee__dbt_tmp"
   
     
     as (
@@ -27,7 +27,7 @@
     web_page,
     notes,
     current_timestamp as insertion_timestamp
-from "northwind_dw"."staging"."stg_employees"
+from "northwind_dw"."main_staging"."stg_employees"
     );
     
   

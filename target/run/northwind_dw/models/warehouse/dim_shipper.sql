@@ -2,7 +2,7 @@
     
 
     create  table
-      "northwind_dw"."warehouse"."dim_shipper__dbt_tmp"
+      "northwind_dw"."main_warehouse"."dim_shipper__dbt_tmp"
   
     
     as (
@@ -16,7 +16,7 @@
         state_province,
         zip_postal_code,
         country_region
-    from "northwind_dw"."staging"."stg_shippers"
+    from "northwind_dw"."main_staging"."stg_shippers"
 )
 
 select

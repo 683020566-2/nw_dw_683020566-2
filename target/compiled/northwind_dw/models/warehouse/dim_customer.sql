@@ -19,4 +19,4 @@ select
     web_page,
     notes,
     current_timestamp as insertion_timestamp
-from "northwind_dw"."staging"."stg_customers"
+from "northwind_dw"."main_staging"."stg_customers"

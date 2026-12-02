@@ -2,7 +2,7 @@
     
 
     create  table
-      "northwind_dw"."warehouse"."dim_product__dbt_tmp"
+      "northwind_dw"."main_warehouse"."dim_product__dbt_tmp"
   
     
     as (
@@ -23,8 +23,8 @@
     p.supplier_id,
     coalesce(s.supplier_company, 'N/A') as supplier_company,
     current_timestamp as insertion_timestamp
-from "northwind_dw"."staging"."stg_products" as p
-left join "northwind_dw"."staging"."stg_suppliers" as s
+from "northwind_dw"."main_staging"."stg_products" as p
+left join "northwind_dw"."main_staging"."stg_suppliers" as s
     on p.supplier_id = s.supplier_id
     );
     

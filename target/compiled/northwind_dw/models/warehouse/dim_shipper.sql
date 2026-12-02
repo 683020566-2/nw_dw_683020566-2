@@ -8,7 +8,7 @@ with known_shippers as (
         state_province,
         zip_postal_code,
         country_region
-    from "northwind_dw"."staging"."stg_shippers"
+    from "northwind_dw"."main_staging"."stg_shippers"
 )
 
 select

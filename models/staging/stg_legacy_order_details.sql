@@ -1,5 +1,5 @@
 select
-    'current' as source_system,
+    'legacy' as source_system,
     id as order_detail_id,
     order_id,
     product_id,
@@ -10,4 +10,4 @@ select
     cast(nullif(cast(date_allocated as varchar), '') as date) as date_allocated,
     purchase_order_id,
     inventory_id
-from {{ source('raw', 'order_details') }}
+from {{ source('raw', 'legacy_order_details') }}

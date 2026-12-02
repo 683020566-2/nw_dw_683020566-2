@@ -27,7 +27,7 @@ days as (
 
 select
     cast(strftime(full_date, '%Y%m%d') as integer)  as date_key,        -- คีย์รูป YYYYMMDD
-    full_date,
+    full_date as date_day,
     year(full_date)                                 as year,
     weekofyear(full_date)                           as year_week,
     dayofyear(full_date)                            as year_day,

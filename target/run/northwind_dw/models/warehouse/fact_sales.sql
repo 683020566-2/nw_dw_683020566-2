@@ -7,9 +7,29 @@
     
     as (
       with all_orders as (
-    select * from "northwind_dw"."main_staging"."stg_orders"
+    select
+        source_system,
+        order_id,
+        employee_id,
+        customer_id,
+        order_date,
+        shipped_date,
+        paid_date,
+        shipper_id,
+        order_status_id
+    from "northwind_dw"."main_staging"."stg_orders"
     union all
-    select * from "northwind_dw"."main_staging"."stg_legacy_orders"
+    select
+        source_system,
+        order_id,
+        employee_id,
+        customer_id,
+        order_date,
+        shipped_date,
+        paid_date,
+        shipper_id,
+        order_status_id
+    from "northwind_dw"."main_staging"."stg_legacy_orders"
 ),
 all_order_details as (
     select * from "northwind_dw"."main_staging"."stg_order_details"

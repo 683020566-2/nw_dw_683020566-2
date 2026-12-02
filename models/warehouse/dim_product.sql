@@ -1,3 +1,10 @@
+with products as (
+    select * from {{ ref('stg_products') }}
+),
+suppliers as (
+    select * from {{ ref('stg_suppliers') }}
+)
+
 select
     row_number() over (order by p.product_id) as product_key,
     p.product_id,
@@ -15,6 +22,5 @@ select
     p.supplier_id,
     coalesce(s.supplier_company, 'N/A') as supplier_company,
     current_timestamp as insertion_timestamp
-from {{ ref('stg_products') }} as p
-left join {{ ref('stg_suppliers') }} as s
-    on p.supplier_id = s.supplier_id
+from products p
+left join suppliers s on p.supplier_id = s.supplier_id

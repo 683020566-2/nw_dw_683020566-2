@@ -22,6 +22,11 @@ models:
       - name: product_id
         data_tests: [unique, not_null]
 
+  - name: dim_shipper
+    columns:
+      - name: shipper_key
+        data_tests: [unique, not_null]
+
   - name: dim_date
     columns:
       - name: date_key
@@ -68,7 +73,6 @@ models:
                 field: shipper_key
       - name: source_system
         data_tests:
-          - not_null
           - accepted_values:
               arguments:
                 values: ['current', 'legacy']

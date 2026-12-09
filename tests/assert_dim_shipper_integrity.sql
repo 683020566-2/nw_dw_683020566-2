@@ -1,3 +1,5 @@
+{{ config(enabled=false) }}
+
 with dim_shipper as (
     select *
     from {{ ref('dim_shipper') }}

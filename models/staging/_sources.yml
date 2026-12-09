@@ -2,16 +2,25 @@ version: 2
 
 sources:
   - name: raw
-    description: Raw Northwind tables loaded from CSV files.
+    description: ตารางข้อมูลดิบของ Northwind ที่นำเข้าจากไฟล์ CSV
     database: northwind_raw
     schema: raw
     tables:
       - name: customer
+        description: ข้อมูลลูกค้าและช่องทางติดต่อของบริษัท รวมถึงหมายเลขโทรศัพท์และที่อยู่
       - name: employees
+        description: ประวัติและข้อมูลติดต่อของพนักงานที่เกี่ยวข้องกับคำสั่งซื้อ
       - name: orders
+        description: ข้อมูลส่วนหัวของคำสั่งซื้อปัจจุบัน เช่น ลูกค้า พนักงาน วันที่ การจัดส่ง การชำระเงิน และสถานะ
       - name: order_details
+        description: รายการสินค้าในคำสั่งซื้อปัจจุบัน เช่น สินค้า จำนวน ราคาต่อหน่วย และส่วนลด
       - name: products
+        description: ข้อมูลสินค้าในแค็ตตาล็อก เช่น ชื่อสินค้า ราคา และข้อมูลผู้จำหน่าย
       - name: suppliers
+        description: ข้อมูลบริษัทและช่องทางติดต่อของผู้จำหน่ายสินค้า
       - name: shippers
+        description: ข้อมูลผู้ให้บริการขนส่งที่ใช้จัดส่งคำสั่งซื้อ
       - name: legacy_orders
+        description: ข้อมูลส่วนหัวของคำสั่งซื้อย้อนหลัง เช่น ลูกค้า พนักงาน วันที่ การจัดส่ง การชำระเงิน และสถานะ
       - name: legacy_order_details
+        description: รายการสินค้าในคำสั่งซื้อย้อนหลัง เช่น สินค้า จำนวน ราคาต่อหน่วย และส่วนลด

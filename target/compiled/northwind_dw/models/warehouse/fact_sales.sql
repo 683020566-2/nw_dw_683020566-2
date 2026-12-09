@@ -43,7 +43,7 @@ select
     od.discount,
     cast(
         od.quantity * od.unit_price * (1 - od.discount)
-        as decimal(18, 2)
+        as decimal(18, 4)
     ) as net_amount,
     od.status_id,
     o.order_status_id,

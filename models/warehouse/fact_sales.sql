@@ -1,4 +1,4 @@
-with all_orders as (
+ n with all_orders as (
     select
         source_system,
         order_id,

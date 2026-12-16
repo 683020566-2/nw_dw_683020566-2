@@ -1,3 +1,10 @@
+with products as (
+    select * from "northwind_dw"."main_staging"."stg_products"
+),
+suppliers as (
+    select * from "northwind_dw"."main_staging"."stg_suppliers"
+)
+
 select
     row_number() over (order by p.product_id) as product_key,
     p.product_id,
@@ -15,6 +22,5 @@ select
     p.supplier_id,
     coalesce(s.supplier_company, 'N/A') as supplier_company,
     current_timestamp as insertion_timestamp
-from "northwind_dw"."main_staging"."stg_products" as p
-left join "northwind_dw"."main_staging"."stg_suppliers" as s
-    on p.supplier_id = s.supplier_id
+from products p
+left join suppliers s on p.supplier_id = s.supplier_id

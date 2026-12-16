@@ -1,11 +1,11 @@
 select
-    'legacy' as source_system,
+    'current' as source_system,
     id as order_id,
     employee_id,
     customer_id,
-    cast(order_date as date) as order_date,
-    cast(shipped_date as date) as shipped_date,
-    cast(paid_date as date) as paid_date,
+    cast(strptime(nullif(cast(order_date as varchar), ''), '%m/%d/%Y %H:%M:%S') as date) as order_date,
+    cast(strptime(nullif(cast(shipped_date as varchar), ''), '%m/%d/%Y %H:%M:%S') as date) as shipped_date,
+    cast(strptime(nullif(cast(paid_date as varchar), ''), '%m/%d/%Y %H:%M:%S') as date) as paid_date,
         
     shipper_id,
     ship_name,

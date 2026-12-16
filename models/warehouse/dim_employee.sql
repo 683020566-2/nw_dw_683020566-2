@@ -1,0 +1,22 @@
+select
+    row_number() over (order by employee_id) as employee_key,
+    employee_id,
+    company,
+    last_name,
+    first_name,
+    concat_ws(' ', first_name, last_name) as employee_name,
+    email_address,
+    job_title,
+    business_phone,
+    home_phone,
+    mobile_phone,
+    fax_number,
+    address,
+    city,
+    state_province,
+    zip_postal_code,
+    country_region,
+    web_page,
+    notes,
+    current_timestamp as insertion_timestamp
+from {{ ref('stg_employees') }}

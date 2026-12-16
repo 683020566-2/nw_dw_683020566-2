@@ -1,14 +1,24 @@
 # nw_dw_683020566-2
 ชนันธร พอนรัมย์
 
-# **Command lines**
-- create python env. witch the name: .venv
-`python -m venv .venv`
+# Northwind ELT
+
+โปรเจกต์นี้ใช้ Python, DuckDB และ dbt เพื่อโหลดข้อมูล Northwind เข้า data warehouse
+
+## สร้าง Python environment
 
 ``` python
 python -m venv .venv
-pip install -r requirement.txt
-
-print('Hello world')
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
-test1
+
+## รัน pipeline
+
+```bash
+python scripts/data_extract.py
+python scripts/load_raw.py
+dbt run
+python scripts/query.py "SELECT * FROM warehouse.dim_product LIMIT 5"
+python scripts/query.py queries/q1_revenue_by_category_month.sql
+```
